@@ -1,2 +1,10 @@
-# git-test
-this repository is used to test Git
+# Git 练习仓库
+
+这是我的第一个 Git 本地练习仓库。
+
+## 练习目录
+
+- [ ] 查看状态 `git status`
+- [ ] 查看差异 `git diff`
+- [ ] 查看提交历史 `git log`
+- [ ] 修改文件并提交第二次
